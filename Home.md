@@ -6,11 +6,11 @@ To develop this web application a scrum agile approach was used, everything was 
 
 ## What is SPG
 
-You can see the final presentation of the lasts user stories [here](https://www.youtube.com/watch?v=R3LhF8WnHHY&ab_channel=BacarusCode)
+You can see the final presentation of the requested user stories [here](https://www.youtube.com/watch?v=R3LhF8WnHHY&ab_channel=BacarusCode)
 
 ## SPG screenshots
 
-The whole usage of SPG web page can be discovered using the application locally (to do so read follow the instructions in the readme file)
+The following screenshots are only some of the pages of SPG web page, if you want to know more you can try the application locally in your machine (to do so read follow the instructions in the readme file).
 
 ### Home page
 

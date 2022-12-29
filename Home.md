@@ -8,6 +8,18 @@ To develop this web application a scrum agile approach was used, everything was 
 
 You can see the final presentation of the requested user stories [here](https://www.youtube.com/watch?v=R3LhF8WnHHY&ab_channel=BacarusCode)
 
+## Code quality (Sonarcloud)
+
+Sonar organization can be found in this [link](https://sonarcloud.io/organizations/se2-group-p12/projects)
+
+### BackEnd sonar report
+
+![image](https://user-images.githubusercontent.com/62254235/210020495-407bdbeb-8636-4669-b134-dbd28ca64c03.png)
+
+### FrontEnd sonar report
+
+![image](https://user-images.githubusercontent.com/62254235/210020525-be139a74-fc6b-4332-9cfd-3d9d79b9609c.png)
+
 ## SPG screenshots
 
 The following screenshots are only some of the pages of SPG web page, if you want to know more you can try the application locally in your machine (to do so read follow the instructions in the readme file).
